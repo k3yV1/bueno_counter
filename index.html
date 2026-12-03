@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff0b8" />
+    <title>Буэно-поймалка!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Буэно-поймалка — главная">
+          <span class="brand-icon" aria-hidden="true">★</span>
+          <span>ИГРОЛЕНД</span>
+        </a>
+        <span class="top-note"><span class="sun-dot"></span> сладкий переполох</span>
+      </header>
+
+      <section class="game-card" aria-labelledby="game-title">
+        <div class="game-heading">
+          <div class="heading-copy">
+            <p class="eyebrow">МИССИЯ ДНЯ</p>
+            <h1 id="game-title">Буэно-<span>поймалка!</span></h1>
+            <p class="subtitle">Лови вкусняшки корзинкой и не зевай!</p>
+          </div>
+          <div class="mascot" aria-hidden="true">
+            <span class="mascot-sparkle">✦</span>
+            <span class="mascot-face">☺</span>
+          </div>
+        </div>
+
+        <div class="scoreboard" aria-label="Счёт игры">
+          <div class="score-box">
+            <span class="score-icon" aria-hidden="true">🍫</span>
+            <span class="score-label">ПОЙМАНО</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="level-box">
+            <span class="score-label">СКОРОСТЬ</span>
+            <strong id="level">1</strong>
+            <span id="speed-text" class="level-caption">спокойный темп</span>
+          </div>
+          <div class="progress-box">
+            <div class="progress-top">
+              <span class="score-label">ДО УСКОРЕНИЯ</span>
+              <span id="progress-count">0 / 5</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Прогресс до ускорения" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+              <span id="progress-fill"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="play-area">
+          <canvas id="game" aria-label="Игровое поле: лови падающие конфеты корзинкой"></canvas>
+          <div class="start-panel" id="start-panel">
+            <div class="start-sticker" aria-hidden="true">🍫</div>
+            <h2>Готова сыграть?</h2>
+            <p>Передвигай корзинку мышкой или стрелками на клавиатуре.</p>
+            <button id="start-button" class="start-button" type="button">Начать игру <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="game-message" id="game-message" role="status" aria-live="polite"></div>
+        </div>
+
+        <footer class="game-footer">
+          <p><span class="key-hint">←</span><span class="key-hint">→</span> двигай корзинку <span class="footer-divider">•</span> каждые 5 буэно — быстрее!</p>
+          <button id="restart-button" class="restart-button" type="button" aria-label="Начать игру заново">↻ <span>Заново</span></button>
+        </footer>
+      </section>
+      <p class="page-note">Собирай сладости — ставь свой рекорд! <span aria-hidden="true">✦</span> <a class="source-link" href="https://www.kinder.com/us/en/kinder-bueno" target="_blank" rel="noopener noreferrer">Фото упаковки: Kinder.com</a></p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
